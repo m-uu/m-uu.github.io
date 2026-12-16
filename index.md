@@ -12,6 +12,6 @@ Hopefully you'll find this worthwhile.
 ## Projects
 
 ### Fertility in the USA since 2011 Among Educated Women
-<a> href="fertility.html" Regression analysis using IPUMS USA data </a>
+[Regression analysis using IPUMS USA data](fertility.html)
 
 
